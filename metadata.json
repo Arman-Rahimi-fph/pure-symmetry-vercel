@@ -1,0 +1,6 @@
+{
+  "name": "Face Symmetry & Rating AI",
+  "description": "An AI-powered application that analyzes facial symmetry, proportions, and features from uploaded images or live camera fees to provide objective symmetry insights and aesthetic metrics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
